@@ -26,6 +26,13 @@ html {
     scroll-behavior: smooth;
 }
 
+header{
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: var(--dark-color);
+}
+
 body {
     font-family: 'Poppins', sans-serif;
     background-color: var(--light-color);
@@ -49,6 +56,7 @@ button {
 
 .navbar{
     display: flex;
+    flex-direction: row;
     justify-content: space-between;
     align-items: center;
     padding: 20px 5%;
@@ -85,6 +93,7 @@ button {
 }
 
 .loginlink{
+    display: flex;
     background-color: var(--primary-color);
     color: white;
     padding: 10px 20px;
@@ -100,6 +109,7 @@ button {
 
 .hero{
     display: flex;
+    flex-direction: row;
     justify-content: space-between;
     align-items: center;
     min-height: 500px;
@@ -113,7 +123,7 @@ button {
 }
 
 .herocontent h2{
-    font-size: 48px;
+    font-size: clamp(1.75rem, 4vw, 3rem);
     line-height: 1.2;
     color: var(--dark-color);
     margin-bottom: 20px;
@@ -163,7 +173,7 @@ button {
 }
 
 .heading h2{
-    font-size: 36px;
+    font-size: clamp(1.75rem, 4vw, 3rem);
 }
 
 .heading p{
@@ -264,5 +274,167 @@ button {
 
 .bookbtn:hover{
     background-color: var(--primary-hover);
+}
+
+section[id] {
+    scroll-margin-top: 100px;
+}
+
+@media (max-width: 1024px) {
+    .navbar{
+        flex-direction: row;
+        flex-wrap: wrap;
+        padding: 16px 24px;
+        gap: 16px;
+    }
+
+    .logo{
+        font-size: 24px;
+    }
+
+    .navigationlist{
+        gap: 16px;
+        font-size: 15px;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        order: 3;
+    }
+
+    .hero{
+        flex-direction: column;
+        padding: 40px 5%;
+        gap: 30px;
+        text-align: center;
+        min-height: auto;
+    }
+
+    .hero p{
+        font-size: 16px;
+    }
+
+    .heroimage {
+    width: 100%;
+    max-width: 650px;
+    }
+
+    .heading{
+        margin-bottom: 30px;
+    }
+
+    .carsection{
+        padding: 60px 5%;
+    }
+
+    .cargrid{
+        gap: 20px;
+    }
+
+    .carcard img{
+        height: 200px;
+    }
+
+    .carcontent{
+        padding: 18px;
+    }
+
+    .carcontent h3{
+        font-size: 22px;
+    }
+
+    .carspecs{
+        font-size: 13px;
+        gap: 12px;
+    }
+
+    .carfooter p{
+        font-size: 20px;
+    }
+
+    section[id] {
+    scroll-margin-top: 140px;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar{
+        flex-direction: column;
+        padding: 12px 16px;
+        gap: 12px;
+    }
+
+    .logo{
+        font-size: 22px;
+    }
+
+    .navigationlist{
+        order: 0;
+        gap: 12px;
+        font-size: 14px;
+        flex-wrap: wrap;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .loginlink{
+        align-items: center;
+        justify-content: center;
+    }
+
+    .hero{
+        padding: 30px 16px;
+        gap: 20px;
+    }
+
+    .hero p{
+        font-size: 15px;
+    }
+
+    .explorebtn{
+        padding: 12px 24px;
+    }
+
+    .heading{
+        margin-bottom: 24px;
+    }
+
+    .carsection{
+        padding: 40px 16px;
+    }
+
+    .cargrid{
+        gap: 16px;
+    }
+
+    .carcard img{
+        height: 180px;
+    }
+
+    .carcontent{
+        padding: 16px;
+    }
+
+    .carcontent h3{
+        font-size: 20px;
+    }
+
+    .carspecs{
+        font-size: 12px;
+        gap: 10px;
+    }
+
+    .carfooter{
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .carfooter p{
+        font-size: 18px;
+    }
+
+    section[id] {
+    scroll-margin-top: 180px;
+    }
 }
 
